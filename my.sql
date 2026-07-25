@@ -398,7 +398,9 @@ select Dept_ID, max(Salary) as Maximum_Salary
 from Employees
 group by Dept_ID;
 
--- 10. WAQTD number of times the salaries have been repeated in Employee table.
+-- 10. WAQTD number of times the salaries have been repe
+
+ated in Employee table.
 select Salary, count(*) as Number_of_Times_Repeated
 from Employees
 group by Salary;
@@ -517,3 +519,6 @@ where Hire_Date = '17-DEC-80';
 SELECT * FROM Employees 
 --WHERE Hire_Date > TO_DATE('1981-12-31', 'YYYY-MM-DD');
 where Hire_Date > '31-DEC-81';
+
+
+
